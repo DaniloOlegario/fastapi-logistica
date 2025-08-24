@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Carregamento de Caminhões</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dashboard de Carregamento</h1>
+
+        <form id="truck-form" class="truck-form-container">
+            <input type="text" id="placa" placeholder="Placa" required>
+            <input type="number" id="capacidade_maxima" placeholder="Capacidade" required>
+            <input type="number" id="paletes_carregados" placeholder="Paletes" required>
+            <input type="datetime-local" id="entrada_cd" placeholder="Entrada CD">
+            <input type="datetime-local" id="saida_cd" placeholder="Saída CD">
+            <div class="form-buttons">
+                <button type="button" id="addButton">Adicionar</button>
+                <button type="button" id="updateButton">Atualizar</button>
+                <button type="button" id="deleteButton">Excluir</button>
+            </div>
+        </form>
+
+        <div id="truck-grid">
+            <p id="loading">Carregando...</p>
+            <p>Nenhum caminhão encontrado.</p>
+        </div>
+
+        <p id="status-message"></p>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
